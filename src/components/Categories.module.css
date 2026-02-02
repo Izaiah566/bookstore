@@ -1,0 +1,18 @@
+.categories {
+  display: flex;
+  overflow-x: auto;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.category {
+  margin-right: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.category:hover {
+  color: #000;
+  font-weight: bold;
+}
